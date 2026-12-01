@@ -1,49 +1,41 @@
-# Project Tracker — Motorcycle Financing QA Project
+# Project Tracker
 
-## Project Baseline
-- System Under Test: Mifos X
-- Business scenario: Motorcycle Financing
-- Current iteration: I1 — Create Loan Product
-- Baseline product: Motorcycle Financing (MCF), configured and saved by project owner
-- Current phase: Requirement Analysis and test design
+**Project:** Loan Financing E2E QA Portfolio  
+**SUT:** Lumen Loan Management System  
+**Business reference:** Publicly available Adira Finance vehicle financing process
 
-## Workstreams
+## Status
 
-| ID | Workstream | Status | Notes |
-|---|---|---|---|
-| P0 | Project setup and scope | In Progress | Repository and project scope established |
-| P1 | Requirement Analysis | In Progress | I1 RA draft prepared; application-specific rules need verification |
-| P2 | Test planning and strategy | Drafted | See project test strategy |
-| P3 | Test design | In Progress | I1 test scenarios drafted; detailed test cases pending |
-| P4 | Test environment | In Progress | Exact application version, URL, roles, and access details need recording |
-| P5 | Manual test execution | Not Started | No formal execution evidence yet |
-| P6 | API testing | Not Started | API availability and access need verification |
-| P7 | UI automation | Not Started | Select stable cases after manual behavior is understood |
-| P8 | Defect, retest, regression | Not Started | Record only defects actually observed |
-| P9 | UAT and test summary | Not Started | Prepare UAT criteria now; execute after feature testing is stable |
-
-## Iteration Status
-
-| Iteration | Feature | Status |
+| Workstream | Status | Catatan |
 |---|---|---|
-| I1 | Create Loan Product | RA and scenario draft in progress |
-| I2 | Create Client | Not Started |
-| I3 | Loan Application | Not Started |
-| I4 | Loan Approval | Not Started |
-| I5 | Loan Disbursement | Not Started |
-| I6 | Repayment | Not Started |
-| I7 | Loan Closure | Not Started |
-| I8 | End-to-End Workflow | Not Started |
+| Repository foundation | In progress | README dan struktur awal disiapkan |
+| SUT setup & exploration | Selesai | Aplikasi berjalan lokal |
+| Positive E2E execution | Selesai | 1 skenario, 7 tahapan, PASS |
+| Business process & scope | Belum dimulai | Perlu difinalisasi dari referensi publik dan kemampuan SUT |
+| E2E test plan | Belum dimulai | Termasuk risk-based prioritization |
+| Test scenarios & test cases | Belum dimulai | Berdasarkan scope yang disetujui |
+| RTM | Belum dimulai | Hubungkan requirement, scenario, dan test case |
+| Negative & boundary testing | Belum dimulai | Belum ada hasil yang boleh diklaim |
+| Defect management | Belum dimulai | Catat hanya defect yang benar-benar ditemukan |
+| UAT plan | Belum dimulai | Simulasi; bukan UAT bisnis aktual |
+| Final report | Belum dimulai | Ringkasan hasil, coverage, risiko, dan batasan |
 
-## Session Log
+## E2E positive scenario yang sudah dijalankan
 
-| Date | Activity | Result |
-|---|---|---|
-| 2026-11-30 | Prepared I1 Requirement Analysis and test-scenario drafts | Documents ready for review; no tests executed |
+- **Loan ID:** `LM-8996217C`
+- **Borrower:** QA Borrower One (data sintetis)
+- **Loan amount:** ₹150,000
+- **Tenure:** 180 hari
+- **Interest:** 12% p.a.
+- **Total repayment:** ₹158,876.71
+- **Pembayaran 1:** ₹50,000 — `QA-UTR-20261201-001`
+- **Pembayaran 2:** ₹108,876.71 — `QA-UTR-20261201-002`
+- **Hasil akhir:** outstanding ₹0; status `CLOSED`
 
-## Working Rules
-1. Do not mark work complete merely because it has been discussed or documented.
-2. Test execution requires actual results and evidence.
-3. Keep the baseline product unchanged during negative and boundary testing.
-4. Clearly label assumptions and unverified application behavior.
-5. UAT preparation can happen during analysis; UAT execution and acceptance must be recorded separately.
+## Aturan pencatatan
+
+1. Status **PASS/FAIL** hanya diberikan setelah hasil aktual diamati.
+2. Rencana pengujian tidak dihitung sebagai eksekusi.
+3. Defect hanya dicatat jika ada perilaku aktual yang menyimpang dari expected result yang memiliki dasar.
+4. Setiap simulasi diberi label simulasi.
+5. Jangan menyamakan aturan Lumen dengan kebijakan Adira Finance.
