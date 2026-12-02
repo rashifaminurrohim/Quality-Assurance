@@ -1,4 +1,3 @@
-
 # QA Portfolio — Loan Financing E2E
 
 Portfolio pengujian perangkat lunak yang berfokus pada proses bisnis pembiayaan, end-to-end testing, risk-based testing, dan defect management.
@@ -42,6 +41,8 @@ Lumen Loan Management System menyediakan alur pinjaman generik:
 
 SUT digunakan untuk menguji fungsi pengajuan dan siklus pinjaman yang tersedia. Tidak semua proses pembiayaan kendaraan pada referensi bisnis tersedia di dalam aplikasi.
 
+## Repository Structure
+
 ## Current Progress
 
 | Activity                           | Status      |
@@ -50,16 +51,16 @@ SUT digunakan untuk menguji fungsi pengajuan dan siklus pinjaman yang tersedia. 
 | SUT Exploration                    | Completed   |
 | Positive E2E Flow Exploration      | Completed   |
 | Business Process Analysis          | Completed   |
-| Test Scope Definition              | In Progress |
-| E2E Test Strategy and Plan         | Not Started |
+| Test Scope Definition              | Completed   |
+| E2E Test Strategy & Plan           | Completed   |
 | Test Scenario and Test Case Design | Not Started |
+| RTM                                | Not Started |
 | Formal Test Execution              | Not Started |
 | Defect Management                  | Not Started |
+| Retesting & Regression Testing     | Not Started |
 | UAT Simulation                     | Not Started |
 
-**Exploration note:** Satu alur positif dari registrasi hingga loan closure telah dijalankan untuk memahami perilaku aplikasi. Alur tersebut teramati berhasil, tetapi belum dianggap sebagai formal test execution karena test case, expected result, dan evidence pengujian formal belum disiapkan.
-
-## Repository Structure
+**Exploration note:** Satu alur positif dari borrower registration hingga loan closure telah diamati berhasil selama eksplorasi. Hasil tersebut bukan formal test execution. Test cases, expected results, dan execution evidence belum disiapkan.
 
 ```text
 QA-study-cases/
@@ -83,6 +84,8 @@ QA-study-cases/
 - [Project Overview](docs/00-project-overview.md)
 - [Business Process Analysis](docs/01-business-process.md)
 - [Test Scope](docs/02-test-scope.md)
+- [E2E Test Strategy](manual-testing/test-plan/e2e-test-strategy.md)
+- [E2E Test Plan](manual-testing/test-plan/e2e-test-plan.md)
 
 ## Project Boundaries
 

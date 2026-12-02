@@ -20,7 +20,7 @@
 | Positive E2E Flow Exploration    | Completed   | Satu alur positif dari registrasi hingga loan closure telah diamati berhasil |
 | Business Process Analysis        | Completed   | Proses referensi dan pemetaan terhadap SUT terdokumentasi                    |
 | Test Scope Definition            | In Progress | Finalisasi cakupan dan pendekatan pengujian                                  |
-| E2E Test Strategy & Plan         | Not Started | Strategi pengujian dan prioritas risiko                                      |
+| E2E Test Strategy & Plan         | Completed   | Strategi, prioritas risiko, dan rencana pengujian terdokumentasi             |
 | Test Scenario & Test Case Design | Not Started | Skenario, langkah, dan expected result                                       |
 | RTM                              | Not Started | Pemetaan requirement ke test case                                            |
 | Formal Test Execution            | Not Started | Eksekusi setelah test case disiapkan                                         |
@@ -77,17 +77,15 @@ Data di atas merupakan hasil observasi pada satu data pengujian sintetis.
 
 ## Next Checkpoint
 
-**E2E Test Strategy & Test Plan**
+**Test Scenario, Test Case & RTM Design**
 
-Output yang direncanakan:
+Planned outputs:
 
-- Test strategy
-- Testing approach
-- Risk assessment
-- Test priority
-- Test schedule
-- Entry and exit criteria
-- Test deliverabl
+- Test scenario list
+- Detailed test cases
+- Preconditions and test data
+- Expected results
+- Requirement Traceability Matrix (RTM)
 
 # Project Tracker
 
