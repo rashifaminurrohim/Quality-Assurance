@@ -1,60 +1,94 @@
+
 # QA Portfolio — Loan Financing E2E
 
-Portfolio pengujian manual untuk mengevaluasi alur pengajuan hingga pelunasan pinjaman pada aplikasi **Lumen Loan Management System**.
+Portfolio pengujian perangkat lunak yang berfokus pada proses bisnis pembiayaan, end-to-end testing, risk-based testing, dan defect management.
 
-## Tujuan
+## Project Overview
+
+| Item               | Description                   |
+| ------------------ | ----------------------------- |
+| Business Reference | Adira Finance — Kredit Motor |
+| System Under Test  | Lumen Loan Management System  |
+| Testing Type       | Manual QA                     |
+| Environment        | Local Development             |
+| Project Status     | In Progress                   |
+
+Portfolio ini menggunakan proses pembiayaan Adira Finance yang tersedia secara publik sebagai referensi bisnis. Pengujian dilakukan pada Lumen, aplikasi open-source terpisah yang bukan merupakan sistem internal Adira Finance.
+
+## Project Objectives
 
 Menunjukkan kemampuan dalam:
-- memahami proses bisnis pembiayaan;
-- menyusun E2E test plan dan risk-based testing;
-- merancang serta menjalankan manual test;
-- menjaga keterlacakan requirement melalui RTM;
-- mencatat dan memvalidasi defect;
-- menyusun UAT plan berbasis simulasi.
 
-## Konteks dan batasan
+- Business Process Analysis
+- End-to-End Test Strategy and Planning
+- Risk-Based Testing
+- Manual Testing and Test Case Design
+- Requirement Traceability Matrix (RTM)
+- Defect Reporting and Tracking
+- Retesting and Regression Testing
+- UAT and Field Testing Simulation
 
-- **Business reference:** proses pembiayaan kendaraan Adira Finance yang tersedia untuk publik.
-- **System Under Test (SUT):** Lumen Loan Management System, aplikasi open-source yang dijalankan secara lokal.
-- Lumen **bukan** sistem milik atau sistem internal Adira Finance.
-- Pengujian dilakukan secara mandiri dengan data sintetis. UAT bersama business user, integrasi bank, dan payment gateway nyata tidak diklaim.
+## Business Process Reference
 
-## Alur E2E
+Referensi proses bisnis mencakup pemilihan kendaraan, simulasi pembiayaan, pengajuan, validasi, survei, persetujuan kredit, dan serah terima kendaraan.
+
+Pemetaan terhadap kemampuan aktual Lumen didokumentasikan dalam [`docs/01-business-process.md`](docs/01-business-process.md).
+
+## System Under Test
+
+Lumen Loan Management System menyediakan alur pinjaman generik:
 
 `Registration → Eligibility → Document Upload → Application → Sanction → Disbursement → Collection → Loan Closure`
 
-| Tahap | Status |
-|---|---|
-| Borrower registration | Selesai — PASS |
-| Personal details & eligibility | Selesai — PASS |
-| Salary slip upload | Selesai — PASS |
-| Loan configuration & submission | Selesai — PASS |
-| Sanction / approval | Selesai — PASS |
-| Disbursement | Selesai — PASS |
-| Collection & loan closure | Selesai — PASS |
+SUT digunakan untuk menguji fungsi pengajuan dan siklus pinjaman yang tersedia. Tidak semua proses pembiayaan kendaraan pada referensi bisnis tersedia di dalam aplikasi.
 
-Status di atas berlaku untuk **satu positive E2E scenario** dengan Loan ID `LM-8996217C`, bukan keseluruhan cakupan pengujian.
+## Current Progress
 
-## Repository
+| Activity                           | Status      |
+| ---------------------------------- | ----------- |
+| SUT Setup                          | Completed   |
+| SUT Exploration                    | Completed   |
+| Positive E2E Flow Exploration      | Completed   |
+| Business Process Analysis          | Completed   |
+| Test Scope Definition              | In Progress |
+| E2E Test Strategy and Plan         | Not Started |
+| Test Scenario and Test Case Design | Not Started |
+| Formal Test Execution              | Not Started |
+| Defect Management                  | Not Started |
+| UAT Simulation                     | Not Started |
 
-| Lokasi | Isi |
-|---|---|
-| `docs/` | Konteks proyek, proses bisnis, dan test scope |
-| `manual-testing/` | Test plan, test cases, execution, dan RTM |
-| `defect-management/` | Pendekatan dan catatan defect |
-| `uat/` | UAT plan dan simulasi |
-| `evidence/` | Bukti eksekusi dan defect |
-| `applications/` | Source code aplikasi SUT |
+**Exploration note:** Satu alur positif dari registrasi hingga loan closure telah dijalankan untuk memahami perilaku aplikasi. Alur tersebut teramati berhasil, tetapi belum dianggap sebagai formal test execution karena test case, expected result, dan evidence pengujian formal belum disiapkan.
 
-## Progress
+## Repository Structure
 
-Lihat [`PROJECT_TRACKER.md`](PROJECT_TRACKER.md) untuk status dan pekerjaan berikutnya.
+```text
+QA-study-cases/
+├── applications/
+│   └── Loan-Management-System/
+├── docs/
+│   ├── 00-project-overview.md
+│   ├── 01-business-process.md
+│   └── 02-test-scope.md
+├── manual-testing/
+├── defect-management/
+├── uat/
+├── evidence/
+├── PROJECT_TRACKER.md
+└── README.md
+```
 
-## Tools
+## Project Documentation
 
-- Lumen Loan Management System
-- Browser dan developer tools
-- Git
-- Dokumentasi Markdown
+- [Project Tracker](PROJECT_TRACKER.md)
+- [Project Overview](docs/00-project-overview.md)
+- [Business Process Analysis](docs/01-business-process.md)
+- [Test Scope](docs/02-test-scope.md)
 
-Detail tools tambahan dicatat hanya jika benar-benar digunakan.
+## Project Boundaries
+
+- Lumen merupakan aplikasi open-source terpisah, bukan sistem internal Adira Finance.
+- Referensi Adira digunakan untuk memahami proses bisnis publik, bukan untuk mengasumsikan aturan internal perusahaan.
+- Data pengujian menggunakan data sintetis.
+- Tidak ada transfer bank atau payment gateway aktual.
+- UAT dan field testing, apabila dilakukan, merupakan simulasi independen.
+- Hasil pengujian hanya berlaku untuk fungsi dan environment SUT yang benar-benar diuji.
