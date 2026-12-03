@@ -215,6 +215,21 @@
 | Test Steps      | 1. Masukkan pembayaran sebesar outstanding balance. 2. Gunakan UTR unik. 3. Submit pembayaran. 4. Periksa status dan outstanding balance. |
 | Expected Result | Outstanding balance menjadi nol dan status pinjaman berubah menjadi Closed.                                                               |
 
+### TC-018 — Supported Salary Slip Upload
+
+| Attribute        | Description                                                                                                                                                                                                                                                                 |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Test Case ID     | TC-018                                                                                                                                                                                                                                                                      |
+| Test Scenario ID | TS-003                                                                                                                                                                                                                                                                      |
+| Requirement ID   | LUM-REQ-003                                                                                                                                                                                                                                                                 |
+| Priority         | Medium                                                                                                                                                                                                                                                                      |
+| Test Type        | Positive                                                                                                                                                                                                                                                                    |
+| Test Data        | TD-FILE-001, TD-FILE-002, TD-FILE-003                                                                                                                                                                                                                                       |
+| Preconditions    | Borrower is registered and has access to the loan application form                                                                                                                                                                                                          |
+| Status           | Not Executed                                                                                                                                                                                                                                                                |
+| Test Steps       | 1. Log in as a registered borrower. 2. Navigate to the loan application form. 3. Upload a valid PDF salary slip below 5 MiB. 4. Verify the upload result. 5. Repeat the upload using a valid JPG file below 5 MiB. 6. Repeat the upload using a valid PNG file below 5 MiB. |
+| Expected Result  | - PDF, JPG, and PNG files are accepted by the application.<br />- The application displays a successful upload confirmation.<br />- The uploaded document is associated with the borrower's application.                                                                  |
+
 ## 3. Execution Record
 
 Seluruh test case di atas berstatus **Not Executed**.

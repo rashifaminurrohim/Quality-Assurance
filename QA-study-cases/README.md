@@ -23,6 +23,8 @@ Menunjukkan kemampuan dalam:
 - Risk-Based Testing
 - Manual Testing and Test Case Design
 - Requirement Traceability Matrix (RTM)
+- Test Data Preparation
+- Test Execution and Evidence Collection
 - Defect Reporting and Tracking
 - Retesting and Regression Testing
 - UAT and Field Testing Simulation
@@ -43,24 +45,6 @@ SUT digunakan untuk menguji fungsi pengajuan dan siklus pinjaman yang tersedia. 
 
 ## Repository Structure
 
-## Current Progress
-
-| Activity                  | Status      |
-| ------------------------- | ----------- |
-| SUT Setup & Exploration   | Completed   |
-| Business Process Analysis | Completed   |
-| Test Scope Definition     | Completed   |
-| E2E Test Strategy & Plan  | Completed   |
-| Test Scenario Design      | Completed   |
-| Test Case Design          | Completed   |
-| RTM Design                | Completed   |
-| Formal Test Execution     | Not Started |
-| Defect Management         | Not Started |
-| Retesting & Regression    | Not Started |
-| UAT Simulation            | Not Started |
-
-Test design saat ini mencakup 9 requirements, 9 test scenarios, dan 17 test cases. Seluruh test cases belum dieksekusi secara formal.
-
 ```text
 QA-study-cases/
 ├── applications/
@@ -70,12 +54,54 @@ QA-study-cases/
 │   ├── 01-business-process.md
 │   └── 02-test-scope.md
 ├── manual-testing/
+│   ├── test-plan/
+│   ├── test-cases/
+│   ├── test-data/
+│   └── RTM/
 ├── defect-management/
 ├── uat/
 ├── evidence/
 ├── PROJECT_TRACKER.md
 └── README.md
 ```
+
+## Current Progress
+
+| Activity                    | Status      |
+| --------------------------- | ----------- |
+| Repository Foundation       | Completed   |
+| SUT Setup & Exploration     | Completed   |
+| Business Process Analysis   | Completed   |
+| Test Scope Definition       | Completed   |
+| E2E Test Strategy & Plan    | Completed   |
+| Test Scenario Design        | Completed   |
+| Test Case Design            | Completed   |
+| RTM Design                  | Completed   |
+| Test Data Preparation       | In Progress |
+| Positive Test Execution     | Not Started |
+| Negative & Boundary Testing | Not Started |
+| Defect Management           | Not Started |
+| Retesting & Regression      | Not Started |
+| UAT Simulation              | Not Started |
+| Field Testing Simulation    | Not Started |
+| Final Test Report           | Not Started |
+
+## Test Design Summary
+
+| Metric                | Quantity |
+| --------------------- | -------: |
+| Defined Requirements  |        9 |
+| Test Scenarios        |        9 |
+| Test Cases            |       18 |
+| Design Coverage       |     100% |
+| Formal Test Execution |        0 |
+| Execution Coverage    |       0% |
+
+Test design mencakup 9 requirements, 9 test scenarios, dan 18 test cases.
+
+Design coverage sebesar 100% menunjukkan bahwa seluruh requirement yang didefinisikan telah memiliki test case terkait. Angka ini tidak menunjukkan bahwa seluruh fungsi aplikasi atau proses bisnis Adira telah tercakup.
+
+Seluruh test case masih berstatus Not Executed. Positive E2E walkthrough sebelumnya merupakan eksplorasi aplikasi, bukan formal test execution.
 
 ## Project Documentation
 
@@ -87,6 +113,7 @@ QA-study-cases/
 - [E2E Test Plan](manual-testing/test-plan/e2e-test-plan.md)
 - [Test Scenarios](manual-testing/test-cases/test-scenarios.md)
 - [Test Cases](manual-testing/test-cases/test-cases.md)
+- [Test Data Matrix](manual-testing/test-data/test-data-matrix.md)
 - [Requirement Traceability Matrix](manual-testing/RTM/requirements-traceability-matrix.md)
 
 ## Project Boundaries
@@ -97,3 +124,4 @@ QA-study-cases/
 - Tidak ada transfer bank atau payment gateway aktual.
 - UAT dan field testing, apabila dilakukan, merupakan simulasi independen.
 - Hasil pengujian hanya berlaku untuk fungsi dan environment SUT yang benar-benar diuji.
+- Test results dan defects hanya dicatat berdasarkan hasil aktual formal test execution.

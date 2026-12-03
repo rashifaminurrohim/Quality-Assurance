@@ -12,37 +12,38 @@
 
 ## Workstream Progress
 
-| Workstream                  | Status      | Notes                                         |
-| --------------------------- | ----------- | --------------------------------------------- |
-| Repository Foundation       | Completed   | Struktur dan dokumentasi awal                 |
-| SUT Setup & Exploration     | Completed   | Aplikasi berhasil dijalankan dan dieksplorasi |
-| Business Process Analysis   | Completed   | Proses referensi dan pemetaan SUT             |
-| Test Scope Definition       | Completed   | In-scope dan out-of-scope                     |
-| E2E Test Strategy & Plan    | Completed   | Strategi dan rencana pengujian                |
-| Test Scenario Design        | Completed   | 9 test scenarios                              |
-| Test Case Design            | Completed   | 17 test cases                                 |
-| RTM Design                  | Completed   | 9 requirements terpetakan                     |
-| Test Data Preparation       | Not Started | Data untuk formal execution                   |
-| Formal Test Execution       | Not Started | Belum ada test case dieksekusi formal         |
-| Negative & Boundary Testing | Not Started | Menunggu execution                            |
-| Defect Management           | Not Started | Menunggu temuan aktual                        |
-| Retesting & Regression      | Not Started | Menunggu defect dan perbaikan                 |
-| UAT Simulation              | Not Started | Persiapan simulasi UAT                        |
-| Field Testing Simulation    | Not Started | Simulasi pendampingan pengguna                |
-| Final Test Report           | Not Started | Laporan akhir pengujian                       |
+| Workstream                  | Status      | Notes                                                              |
+| --------------------------- | ----------- | ------------------------------------------------------------------ |
+| Repository Foundation       | Completed   | Struktur dan dokumentasi awal                                      |
+| SUT Setup & Exploration     | Completed   | Aplikasi berhasil dijalankan dan dieksplorasi                      |
+| Business Process Analysis   | Completed   | Proses referensi dan pemetaan SUT                                  |
+| Test Scope Definition       | Completed   | In-scope dan out-of-scope                                          |
+| E2E Test Strategy & Plan    | Completed   | Strategi dan rencana pengujian                                     |
+| Test Scenario Design        | Completed   | 9 test scenarios                                                   |
+| Test Case Design            | Completed   | 18 test cases                                                      |
+| RTM Design                  | Completed   | 9 requirements terpetakan                                          |
+| Test Data Preparation       | In Progress | Test data matrix disusun; fixture perlu disiapkan dan diverifikasi |
+| Positive Test Execution     | Not Started | Belum ada formal test execution                                    |
+| Negative & Boundary Testing | Not Started | Menunggu positive execution dan persiapan data                     |
+| Defect Management           | Not Started | Menunggu temuan aktual                                             |
+| Retesting & Regression      | Not Started | Menunggu defect dan perbaikan                                      |
+| UAT Simulation              | Not Started | Persiapan simulasi UAT                                             |
+| Field Testing Simulation    | Not Started | Simulasi pendampingan pengguna                                     |
+| Final Test Report           | Not Started | Laporan akhir pengujian                                            |
 
-## Next Checkpoint
+## Test Design Summary
 
-**Test Data Preparation & Formal Test Execution**
+| Metric                              | Result |
+| ----------------------------------- | -----: |
+| Defined Requirements                |      9 |
+| Test Scenarios                      |      9 |
+| Test Cases                          |     18 |
+| Requirements with Test Case Mapping |      9 |
+| Design Coverage                     |   100% |
+| Executed Test Cases                 |      0 |
+| Execution Coverage                  |     0% |
 
-Planned outputs:
-
-- Test data set
-- Test execution records
-- Actual results
-- Evidence
-- PASS / FAIL / BLOCKED status
-- Defect records, if any
+Design coverage menunjukkan keterhubungan antara requirement yang didefinisikan dengan test case. Execution coverage masih 0% karena belum ada formal test execution yang dicatat.
 
 ## Exploration Record
 
@@ -77,6 +78,25 @@ Exploration ini merupakan proses pemahaman aplikasi, bukan hasil formal test exe
 
 Data di atas merupakan hasil observasi pada satu data pengujian sintetis.
 
+## Test Data Preparation
+
+Test data dirancang untuk mendukung 18 test cases yang telah dibuat.
+
+Cakupan data:
+
+- Borrower registration dan duplicate email.
+- Eligibility validation dan boundary values.
+- Salary slip dengan format PDF, JPG, PNG, dan format tidak didukung.
+- File size boundary pada 5 MiB.
+- Loan principal dan tenure boundary.
+- Loan calculation.
+- Application approval dan rejection.
+- Partial payment, full payment, invalid payment, dan duplicate UTR.
+
+Dokumen utama: [`manual-testing/test-data/test-data-matrix.md`](manual-testing/test-data/test-data-matrix.md).
+
+Status persiapan tetap In Progress sampai seluruh fixture tersedia dan telah diverifikasi.
+
 ## Working Rules
 
 1. Pisahkan hasil eksplorasi dari formal test execution.
@@ -87,57 +107,22 @@ Data di atas merupakan hasil observasi pada satu data pengujian sintetis.
 6. Bedakan aturan aplikasi Lumen dengan kebijakan pembiayaan Adira Finance.
 7. UAT dan field testing harus diberi label simulasi.
 8. Jangan mengklaim pengujian integrasi bank atau payment gateway aktual.
+9. Gunakan data sintetis untuk seluruh aktivitas pengujian.
+10. Catat actual result dan evidence reference untuk setiap test case yang dieksekusi.
 
 ## Next Checkpoint
 
-**Test Scenario, Test Case & RTM Design**
+**Test Data Preparation — Fixture Verification**
 
 Planned outputs:
 
-- Test scenario list
-- Detailed test cases
-- Preconditions and test data
-- Expected results
-- Requirement Traceability Matrix (RTM)
+- Synthetic borrower data.
+- Eligibility boundary data.
+- Valid and invalid document fixtures.
+- Verified file sizes.
+- Loan calculation data.
+- Application lifecycle data.
+- Payment and UTR data.
+- Test data readiness confirmation.
 
-# Project Tracker
-
-**Project:** Loan Financing E2E QA Portfolio
-**SUT:** Lumen Loan Management System
-**Business reference:** Publicly available Adira Finance vehicle financing process
-
-## Status
-
-| Workstream                  | Status        | Catatan                                                    |
-| --------------------------- | ------------- | ---------------------------------------------------------- |
-| Repository foundation       | In progress   | README dan struktur awal disiapkan                         |
-| SUT setup & exploration     | Selesai       | Aplikasi berjalan lokal                                    |
-| Positive E2E execution      | Selesai       | 1 skenario, 7 tahapan, PASS                                |
-| Business process & scope    | Belum dimulai | Perlu difinalisasi dari referensi publik dan kemampuan SUT |
-| E2E test plan               | Belum dimulai | Termasuk risk-based prioritization                         |
-| Test scenarios & test cases | Belum dimulai | Berdasarkan scope yang disetujui                           |
-| RTM                         | Belum dimulai | Hubungkan requirement, scenario, dan test case             |
-| Negative & boundary testing | Belum dimulai | Belum ada hasil yang boleh diklaim                         |
-| Defect management           | Belum dimulai | Catat hanya defect yang benar-benar ditemukan              |
-| UAT plan                    | Belum dimulai | Simulasi; bukan UAT bisnis aktual                          |
-| Final report                | Belum dimulai | Ringkasan hasil, coverage, risiko, dan batasan             |
-
-## E2E positive scenario yang sudah dijalankan
-
-- **Loan ID:** `LM-8996217C`
-- **Borrower:** QA Borrower One (data sintetis)
-- **Loan amount:** ₹150,000
-- **Tenure:** 180 hari
-- **Interest:** 12% p.a.
-- **Total repayment:** ₹158,876.71
-- **Pembayaran 1:** ₹50,000 — `QA-UTR-20261201-001`
-- **Pembayaran 2:** ₹108,876.71 — `QA-UTR-20261201-002`
-- **Hasil akhir:** outstanding ₹0; status `CLOSED`
-
-## Aturan pencatatan
-
-1. Status **PASS/FAIL** hanya diberikan setelah hasil aktual diamati.
-2. Rencana pengujian tidak dihitung sebagai eksekusi.
-3. Defect hanya dicatat jika ada perilaku aktual yang menyimpang dari expected result yang memiliki dasar.
-4. Setiap simulasi diberi label simulasi.
-5. Jangan menyamakan aturan Lumen dengan kebijakan Adira Finance.
+Setelah persiapan data selesai, tahap berikutnya adalah **Positive Test Execution**.

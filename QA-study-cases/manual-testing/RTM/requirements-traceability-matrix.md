@@ -1,4 +1,3 @@
-
 # Requirement Traceability Matrix (RTM)
 
 ## 1. Requirement Basis
@@ -25,7 +24,7 @@ Requirement berikut diturunkan dari dokumentasi dan aturan fungsional Lumen Loan
 | -------------- | ----------- | ---------------------- | -------- | ---------------- |
 | LUM-REQ-001    | TS-001      | TC-001, TC-002         | Low      | Not Executed     |
 | LUM-REQ-002    | TS-002      | TC-003, TC-004         | Medium   | Not Executed     |
-| LUM-REQ-003    | TS-003      | TC-005, TC-006         | Medium   | Not Executed     |
+| LUM-REQ-003    | TS-003      | TC-005, TC-006, TC-018 | Medium   | Not Executed     |
 | LUM-REQ-004    | TS-004      | TC-007, TC-008, TC-009 | Critical | Not Executed     |
 | LUM-REQ-005    | TS-005      | TC-010                 | High     | Not Executed     |
 | LUM-REQ-006    | TS-006      | TC-011, TC-012         | High     | Not Executed     |
@@ -46,13 +45,4 @@ Requirement berikut diturunkan dari dokumentasi dan aturan fungsional Lumen Loan
 
 **Design coverage: 100%** — seluruh requirement yang didefinisikan telah memiliki scenario dan test case.
 
-**Execution coverage: 0%** — belum ada test case yang dieksekusi secara formal.
-
-Coverage ini hanya berlaku untuk requirement yang tercantum dalam dokumen ini, bukan keseluruhan proses bisnis Adira Finance.
-
-## 5. Notes
-
-- Requirement ID menggunakan prefix LUM untuk membedakan requirement SUT dari business reference Adira.
-- Test case yang belum dieksekusi tidak boleh diberi status PASS atau FAIL.
-- RTM diperbarui jika requirement, scenario, atau test case berubah.
-- Requirement yang tidak dapat diuji karena keterbatasan SUT harus dicatat sebagai gap atau out-of-scope.
+**Execution coverage: 0%** — belum ada test case yang dieksekusi.
