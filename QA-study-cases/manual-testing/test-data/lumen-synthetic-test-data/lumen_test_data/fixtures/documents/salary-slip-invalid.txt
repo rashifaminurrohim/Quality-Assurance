@@ -1,0 +1,4 @@
+SAMPLE - NOT A REAL SALARY SLIP
+This TXT file is intentionally provided as an unsupported-format test fixture.
+Employee: QA Borrower One
+Monthly Salary: INR 50,000.00

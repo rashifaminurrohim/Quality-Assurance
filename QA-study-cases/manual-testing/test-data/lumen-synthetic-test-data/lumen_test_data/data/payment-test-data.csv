@@ -1,0 +1,7 @@
+﻿Data ID,Payment Amount INR,UTR,Purpose
+TD-PAY-001,50000,QA-UTR-20261203-001,Partial payment
+TD-PAY-002,108876.71,QA-UTR-20261203-002,Remaining balance; confirm actual outstanding first
+TD-PAY-003,0,QA-UTR-20261203-003,Invalid zero payment
+TD-PAY-004,-1,QA-UTR-20261203-004,Invalid negative payment
+TD-PAY-005,Current outstanding + 1,QA-UTR-20261203-005,Overpayment rejection
+TD-PAY-006,Valid amount,QA-UTR-20261203-001,Duplicate UTR

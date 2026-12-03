@@ -1,0 +1,7 @@
+﻿Data ID,Age at execution date,Monthly Salary INR,Employment,Expected Result
+TD-EL-001,22,30000,Salaried,Ineligible
+TD-EL-002,23,30000,Salaried,Eligible
+TD-EL-003,50,30000,Salaried,Eligible
+TD-EL-004,51,30000,Salaried,Ineligible
+TD-EL-005,30,24999,Salaried,Ineligible
+TD-EL-006,30,25000,Salaried,Eligible

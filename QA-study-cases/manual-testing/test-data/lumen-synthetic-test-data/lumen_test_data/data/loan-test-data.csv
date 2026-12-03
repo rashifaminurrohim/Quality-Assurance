@@ -1,0 +1,11 @@
+﻿Data ID,Principal INR,Annual Interest Rate %,Tenure Days,Expected Interest INR,Purpose / Expected
+TD-LOAN-001,150000,12,180,8876.71,158876.71
+TD-LOAN-002,50000,12,180,,Minimum allowed amount
+TD-LOAN-003,500000,12,180,,Maximum allowed amount
+TD-LOAN-004,49999,12,180,,Below minimum
+TD-LOAN-005,500001,12,180,,Above maximum
+TD-TEN-001,50000,12,30,,Minimum allowed tenure
+TD-TEN-002,50000,12,365,,Maximum allowed tenure
+TD-TEN-003,50000,12,29,,Below minimum
+TD-TEN-004,50000,12,366,,Above maximum
+TD-TEN-005,50000,12,180,,Typical valid tenure
