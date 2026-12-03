@@ -45,22 +45,21 @@ SUT digunakan untuk menguji fungsi pengajuan dan siklus pinjaman yang tersedia. 
 
 ## Current Progress
 
-| Activity                           | Status      |
-| ---------------------------------- | ----------- |
-| SUT Setup                          | Completed   |
-| SUT Exploration                    | Completed   |
-| Positive E2E Flow Exploration      | Completed   |
-| Business Process Analysis          | Completed   |
-| Test Scope Definition              | Completed   |
-| E2E Test Strategy & Plan           | Completed   |
-| Test Scenario and Test Case Design | Not Started |
-| RTM                                | Not Started |
-| Formal Test Execution              | Not Started |
-| Defect Management                  | Not Started |
-| Retesting & Regression Testing     | Not Started |
-| UAT Simulation                     | Not Started |
+| Activity                  | Status      |
+| ------------------------- | ----------- |
+| SUT Setup & Exploration   | Completed   |
+| Business Process Analysis | Completed   |
+| Test Scope Definition     | Completed   |
+| E2E Test Strategy & Plan  | Completed   |
+| Test Scenario Design      | Completed   |
+| Test Case Design          | Completed   |
+| RTM Design                | Completed   |
+| Formal Test Execution     | Not Started |
+| Defect Management         | Not Started |
+| Retesting & Regression    | Not Started |
+| UAT Simulation            | Not Started |
 
-**Exploration note:** Satu alur positif dari borrower registration hingga loan closure telah diamati berhasil selama eksplorasi. Hasil tersebut bukan formal test execution. Test cases, expected results, dan execution evidence belum disiapkan.
+Test design saat ini mencakup 9 requirements, 9 test scenarios, dan 17 test cases. Seluruh test cases belum dieksekusi secara formal.
 
 ```text
 QA-study-cases/
@@ -86,6 +85,9 @@ QA-study-cases/
 - [Test Scope](docs/02-test-scope.md)
 - [E2E Test Strategy](manual-testing/test-plan/e2e-test-strategy.md)
 - [E2E Test Plan](manual-testing/test-plan/e2e-test-plan.md)
+- [Test Scenarios](manual-testing/test-cases/test-scenarios.md)
+- [Test Cases](manual-testing/test-cases/test-cases.md)
+- [Requirement Traceability Matrix](manual-testing/RTM/requirements-traceability-matrix.md)
 
 ## Project Boundaries
 

@@ -12,24 +12,37 @@
 
 ## Workstream Progress
 
-| Workstream                       | Status      | Notes                                                                        |
-| -------------------------------- | ----------- | ---------------------------------------------------------------------------- |
-| Repository Foundation            | Completed   | Struktur repository dan dokumentasi awal tersedia                            |
-| SUT Setup                        | Completed   | Lumen berhasil dijalankan secara lokal                                       |
-| SUT Exploration                  | Completed   | Fitur utama dan alur aplikasi telah dieksplorasi                             |
-| Positive E2E Flow Exploration    | Completed   | Satu alur positif dari registrasi hingga loan closure telah diamati berhasil |
-| Business Process Analysis        | Completed   | Proses referensi dan pemetaan terhadap SUT terdokumentasi                    |
-| Test Scope Definition            | In Progress | Finalisasi cakupan dan pendekatan pengujian                                  |
-| E2E Test Strategy & Plan         | Completed   | Strategi, prioritas risiko, dan rencana pengujian terdokumentasi             |
-| Test Scenario & Test Case Design | Not Started | Skenario, langkah, dan expected result                                       |
-| RTM                              | Not Started | Pemetaan requirement ke test case                                            |
-| Formal Test Execution            | Not Started | Eksekusi setelah test case disiapkan                                         |
-| Negative & Boundary Testing      | Not Started | Validasi input dan batas aturan bisnis                                       |
-| Defect Management                | Not Started | Pelaporan dan pelacakan defect                                               |
-| Retesting & Regression           | Not Started | Validasi perbaikan dan dampaknya                                             |
-| UAT Simulation                   | Not Started | Persiapan dan pelaksanaan simulasi UAT                                       |
-| Field Testing Simulation         | Not Started | Simulasi pendampingan pengujian pengguna                                     |
-| Final Test Report                | Not Started | Ringkasan hasil pengujian                                                    |
+| Workstream                  | Status      | Notes                                         |
+| --------------------------- | ----------- | --------------------------------------------- |
+| Repository Foundation       | Completed   | Struktur dan dokumentasi awal                 |
+| SUT Setup & Exploration     | Completed   | Aplikasi berhasil dijalankan dan dieksplorasi |
+| Business Process Analysis   | Completed   | Proses referensi dan pemetaan SUT             |
+| Test Scope Definition       | Completed   | In-scope dan out-of-scope                     |
+| E2E Test Strategy & Plan    | Completed   | Strategi dan rencana pengujian                |
+| Test Scenario Design        | Completed   | 9 test scenarios                              |
+| Test Case Design            | Completed   | 17 test cases                                 |
+| RTM Design                  | Completed   | 9 requirements terpetakan                     |
+| Test Data Preparation       | Not Started | Data untuk formal execution                   |
+| Formal Test Execution       | Not Started | Belum ada test case dieksekusi formal         |
+| Negative & Boundary Testing | Not Started | Menunggu execution                            |
+| Defect Management           | Not Started | Menunggu temuan aktual                        |
+| Retesting & Regression      | Not Started | Menunggu defect dan perbaikan                 |
+| UAT Simulation              | Not Started | Persiapan simulasi UAT                        |
+| Field Testing Simulation    | Not Started | Simulasi pendampingan pengguna                |
+| Final Test Report           | Not Started | Laporan akhir pengujian                       |
+
+## Next Checkpoint
+
+**Test Data Preparation & Formal Test Execution**
+
+Planned outputs:
+
+- Test data set
+- Test execution records
+- Actual results
+- Evidence
+- PASS / FAIL / BLOCKED status
+- Defect records, if any
 
 ## Exploration Record
 
